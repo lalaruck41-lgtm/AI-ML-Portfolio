@@ -1,25 +1,18 @@
 AI-ML-Portfolio/
 │
 ├── README.md
-├── index.md
+├── index.html
 │
 ├── artifacts/
 │   ├── 01-ai-development-timeline/
-│   │   ├── AI-Development-Timeline.pptx
-│   │   └── project-overview.md
-│   │
 │   └── 02-machine-learning-vs-deep-learning/
-│       ├── ML-vs-DL-Customer-Analytics.pdf
-│       └── project-overview.md
 │
 ├── Artifact-3-Predictive-Analytics/
-│
 ├── Artifact-4-Federated-Learning/
-│   ├── README.md
-│   └── Federated-Learning-Case-Study.md
 │
-└── assets/
-    └── profile-photo.jpg
+└── Artifact-5-AI-ML-Leadership/
+    ├── README.md
+    └── Personal-Framework-for-AI-ML-Leadership.md
 
 ---
 
@@ -28,6 +21,14 @@ AI-ML-Portfolio/
 Welcome to my professional portfolio, showcasing my academic projects and developing competencies in Artificial Intelligence, Machine Learning, and Business Analytics.
 
 ## Featured Projects
+
+### Artifact 5: My Personal Framework for Responsible AI/ML Leadership
+A personal framework connecting AI/ML innovation with business strategy, ethical responsibility, organizational change, and human-centered leadership.
+
+[View Artifact 5 Overview](Artifact-5-AI-ML-Leadership/README.md)
+
+[Read the Complete Personal Framework](Artifact-5-AI-ML-Leadership/Personal-Framework-for-AI-ML-Leadership.md)
+
 
 ### Artifact 1: AI Development Timeline
 Exploration of the history and evolution of artificial intelligence.
